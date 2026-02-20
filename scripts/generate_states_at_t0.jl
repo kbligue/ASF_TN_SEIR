@@ -8,7 +8,7 @@ using DelimitedFiles
 using Tables
 
 data_folder = "data"
-data_file_name = "population.CSV"
+data_file_name = "population.csv"
 output_folder = "data"
 
 p_E = 0.001
@@ -20,7 +20,7 @@ population = vec(readdlm(input_path, ',', Int32))
 
 D_size = length(population)
 
-X = zeros(Int32, D, 4)
+X = zeros(Int32, D_size, 4)
 
 E0 = Int32.(rand.(Binomial.(population, p_E)))
 I0 = Int32.(rand.(Binomial.(population, p_I)))
