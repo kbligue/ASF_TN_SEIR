@@ -1,0 +1,27 @@
+# LaTeX auxiliary files
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+*.nav
+*.snm
+*.vrb
+
+# Plot / image outputs
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.pdf
+
+# Generated simulation outputs
+result/
+data/states_at_t0.csv
+
+# Julia
+Manifest.toml
